@@ -1,0 +1,17 @@
+북미용
+```
+host=prod.na2.lol.riotgames.com
+xmpp_server_url=chat.na2.lol.riotgames.com
+ladderURL=http://www.leagueoflegends.com/ladders
+storyPageURL=http://www.leagueoflegends.com/story
+lq_uri=https://lq.na2.lol.riotgames.com 
+ekg_uri=https://ekg.riotgames.com
+regionTag=na
+rssStatusURLs=null
+lobbyLandingURL=http://frontpage.na.leagueoflegends.com/$localeCode/client/landing
+loadModuleChampionDetail=true
+featuredGamesURL=http://spectator.na1.lol.riotgames.com:80/observer-mode/rest/featured
+riotDataServiceDataSendProbability=1.0
+platformId=na1
+useOldChatRenderers=true
+```
