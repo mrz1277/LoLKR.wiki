@@ -1,5 +1,5 @@
 북미
-```
+```properties
 host=prod.na2.lol.riotgames.com
 xmpp_server_url=chat.na2.lol.riotgames.com
 ladderURL=http://www.leagueoflegends.com/ladders
@@ -17,19 +17,17 @@ useOldChatRenderers=true
 ```
 
 한국
-```
-host=prod.kr.lol.riotgames.com
+```properties
+host=prod.kr.lol.riotgames.com,prod.kr.lol.riotgames.com
 xmpp_server_url=chat.kr.lol.riotgames.com
-ladderURL=http://www.leagueoflegends.co.kr
-storyPageURL=http://leagueoflegends.co.kr/launcher/journal.php
 lq_uri=https://lq.kr.lol.riotgames.com
-ekg_uri=https://ekg.riotgames.com
-regionTag=kr
 rssStatusURLs=null
-lobbyLandingURL=http://landing.leagueoflegends.co.kr
-loadModuleChampionDetail=true
+regionTag=kr
+lobbyLandingURL=http://frontpage.kr.leagueoflegends.com/ko_KR/client/landing
 featuredGamesURL=http://spectator.kr.lol.riotgames.com:80/observer-mode/rest/featured
+storyPageURL=http://www.leagueoflegends.co.kr/launcher/journal.php
+ladderURL=http://www.leagueoflegends.co.kr
+platformId=KR
+ekg_uri=https://ekg.riotgames.com
 riotDataServiceDataSendProbability=1.0
-platformId=kr
-useOldChatRenderers=true
 ```
